@@ -1,3 +1,4 @@
+
 {
   "versionName": "1.0",
   "versionCode": 6,
@@ -6,5 +7,5 @@
   "title": "MODDY update available",
   "message": "A newer version of MODDY is ready.",
   "releaseNotes": "First update system test.",
-  "downloadUrl": "https://github.com/Ntoshmoddy/Moddy-app-updates/releases/download/V1.0/info.moddy.apps.com_1.0_1.apk
+  "downloadUrl": "https://github.com/Ntoshmoddy/Moddy-app-updates/releases/download/V1.0/info.moddy.apps.com_1.0_1.apk"
 }
